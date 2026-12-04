@@ -768,7 +768,7 @@ requires-dist = [
     { name = "jupyterlab", marker = "extra == 'examples'", specifier = ">=4" },
     { name = "lisaorbits", marker = "extra == 'numeric-orbits'", specifier = ">=3.0.3" },
     { name = "numpy", specifier = ">=1.26.4" },
-    { name = "scipy", marker = "extra == 'numeric-orbits'", specifier = ">=1.8" },
+    { name = "scipy", marker = "extra == 'numeric-orbits'", specifier = ">=1.18.1" },
 ]
 provides-extras = ["numeric-orbits", "examples"]
 
